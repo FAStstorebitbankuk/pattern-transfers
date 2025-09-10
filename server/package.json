@@ -8,26 +8,26 @@
     "lint": "eslint **/*.js -c .eslintrc.json"
   },
   "dependencies": {
-    "@hapi/boom": "^7.4.2",
-    "axios": "^0.26.1",
-    "cookie-parser": "~1.4.3",
-    "debug": "~2.6.9",
-    "express": "~4.16.0",
+    "@hapi/boom": "^7.4.11",
+    "axios": "^1.11.0",
+    "cookie-parser": "~1.4.7",
+    "debug": "~4.4.1",
+    "express": "~4.21.2",
     "express-promise-router": "^3.0.3",
-    "lodash": "^4.17.19",
-    "morgan": "~1.9.0",
-    "node-fetch": "^2.3.0",
+    "lodash": "^4.17.21",
+    "morgan": "~1.10.1",
+    "node-fetch": "^2.6.7",
     "pg": "^8.7.1",
-    "plaid": "^10.5.0",
-    "socket.io": "^2.2.0"
+    "plaid": "^38.1.0",
+    "socket.io": "^4.8.1"
   },
   "devDependencies": {
-    "eslint": "^6.2.1",
-    "eslint-config-airbnb-base": "^14.0.0",
+    "eslint": "^9.35.0",
+    "eslint-config-airbnb-base": "^14.2.1",
     "eslint-config-prettier": "^6.1.0",
     "eslint-plugin-import": "^2.18.0",
     "eslint-plugin-prettier": "^3.0.1",
-    "nodemon": "^2.0.4",
+    "nodemon": "^2.0.22",
     "prettier": "^1.16.4"
   }
 }
